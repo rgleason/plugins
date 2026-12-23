@@ -2,7 +2,7 @@
 <!--  -->
 <plugin version="1">
   <name> Logbook </name>
-  <version> 1.5.10.0+2384.bf42703 </version>
+  <version> 1.5.10.0+2391.ee01f82 </version>
   <release> 0 </release>
   <summary> Complex, feature-rich logbook </summary>
 
@@ -20,6 +20,6 @@ search LogbookKonni
   <target>debian-x86_64</target>
   <target-version>12</target-version>
   <target-arch>x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-alpha/raw/names/Logbook-1.5-debian-x86_64-12-tarball/versions/1.5.10.0+2384.bf42703/Logbook-1.5.10.0+2384.bf42703_debian-x86_64-12-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> 48993e01c93701e0d745a2b727b3d3179d6af29fbe92b42beab61b1d2ec5793f </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-alpha/raw/names/Logbook-1.5-debian-x86_64-12-tarball/versions/1.5.10.0+2391.ee01f82/Logbook-1.5.10.0+2391.ee01f82_debian-x86_64-12-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> c4de0b7af94504591f7ffbd8977c8c6249037c7013aa30a34438d381c58d695b </tarball-checksum>
 </plugin>
