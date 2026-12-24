@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/rgleason/vdr_pi/6676 -->
+<!-- https://circleci.com/gh/rgleason/vdr_pi/6685 -->
 <plugin version="1">
   <name> VDR </name>
-  <version> 1.4.3.0+6676.6577585 </version>
+  <version> 1.4.3.0+6685.05f01fa </version>
   <release> 0 </release>
   <summary> Voyage Data Recorder </summary>
 
@@ -19,6 +19,6 @@ Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test p
   <target>flatpak-x86_64</target>
   <target-version>26.08</target-version>
   <target-arch>x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-alpha/raw/names/VDR-1.4-flatpak-x86_64-26.08-tarball/versions/1.4.3.0+6676.6577585/VDR-1.4.3.0+6676.6577585_flatpak-x86_64-26.08-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> e83b8d9bdb5c6305d86612f707c2d6bc8538def281310e5659057ae9dd8e3bf5 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-alpha/raw/names/VDR-1.4-flatpak-x86_64-26.08-tarball/versions/1.4.3.0+6685.05f01fa/VDR-1.4.3.0+6685.05f01fa_flatpak-x86_64-26.08-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> 5191b80af4b42d4457a35d4c629ffe7b5f258c78d78abb4814fe1b5c32386c86 </tarball-checksum>
 </plugin>
