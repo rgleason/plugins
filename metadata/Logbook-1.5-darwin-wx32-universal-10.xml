@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/rgleason/LogbookKonni_pi/2450 -->
+<!-- https://circleci.com/gh/rgleason/LogbookKonni_pi/2474 -->
 <plugin version="1">
   <name> Logbook </name>
-  <version> 1.5.10.0+2450.cfcec99 </version>
+  <version> 1.5.10.0+2474.5dfaa00 </version>
   <release> 0 </release>
   <summary> Complex, feature-rich logbook </summary>
 
@@ -20,6 +20,6 @@ search LogbookKonni
   <target>darwin-wx32</target>
   <target-version>10</target-version>
   <target-arch>arm64;x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-alpha/raw/names/Logbook-1.5-darwin-wx32-universal-10-tarball/versions/1.5.10.0+2450.cfcec99/Logbook-1.5.10.0+2450.cfcec99_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> 1069a401580085ce0c189f920c15cd92b2704e409177cdf39d7ba704edacb063 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-alpha/raw/names/Logbook-1.5-darwin-wx32-universal-10-tarball/versions/1.5.10.0+2474.5dfaa00/Logbook-1.5.10.0+2474.5dfaa00_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> 3b408032c3c614e3430af278c1582613124a99e384e2a708836877a6b91d130a </tarball-checksum>
 </plugin>
