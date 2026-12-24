@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/rgleason/LogbookKonni_pi/2398 -->
+<!-- https://circleci.com/gh/rgleason/LogbookKonni_pi/2407 -->
 <plugin version="1">
   <name> Logbook </name>
-  <version> 1.5.10.0+2398.ee01f82 </version>
+  <version> 1.5.10.0+2407.ebd1057 </version>
   <release> 0 </release>
   <summary> Complex, feature-rich logbook </summary>
 
@@ -20,6 +20,6 @@ search LogbookKonni
   <target>android-arm64</target>
   <target-version>16</target-version>
   <target-arch>arm64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-alpha/raw/names/Logbook-1.5-android-arm64-A64-16-tarball/versions/1.5.10.0+2398.ee01f82/Logbook-1.5.10.0+2398.ee01f82_android-arm64-16-arm64.tar.gz </tarball-url>
-  <tarball-checksum> 11aab008c727abcf787a51f55ba8f9bd569fb633747c685fce9e3919363d2d65 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-alpha/raw/names/Logbook-1.5-android-arm64-A64-16-tarball/versions/1.5.10.0+2407.ebd1057/Logbook-1.5.10.0+2407.ebd1057_android-arm64-16-arm64.tar.gz </tarball-url>
+  <tarball-checksum> 9d1c931db1dd2f2c8a126ee0089dd74bf89a2d195796e32aaa418e63a28cc9da </tarball-checksum>
 </plugin>
