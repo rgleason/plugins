@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/rgleason/LogbookKonni_pi/2502 -->
+<!-- https://circleci.com/gh/rgleason/LogbookKonni_pi/2512 -->
 <plugin version="1">
   <name> Logbook </name>
-  <version> 1.5.10.0+2502.71d243f </version>
+  <version> 1.5.10.0+2512.d010186 </version>
   <release> 0 </release>
   <summary> Complex, feature-rich logbook </summary>
 
@@ -20,6 +20,6 @@ search LogbookKonni
   <target>flatpak-aarch64</target>
   <target-version>24.08</target-version>
   <target-arch>aarch64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-alpha/raw/names/Logbook-1.5-flatpak-aarch64-A64-24.08-tarball/versions/1.5.10.0+2502.71d243f/Logbook-1.5.10.0+2502.71d243f_flatpak-aarch64-24.08-aarch64.tar.gz </tarball-url>
-  <tarball-checksum> 1c484e1c15053fd4d36c287ad9c057e694d1a9b6404d75f6e26bb3d0ad8c46d6 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-alpha/raw/names/Logbook-1.5-flatpak-aarch64-A64-24.08-tarball/versions/1.5.10.0+2512.d010186/Logbook-1.5.10.0+2512.d010186_flatpak-aarch64-24.08-aarch64.tar.gz </tarball-url>
+  <tarball-checksum> bf98c9ac6b4c9b21cb2b2a1d02f8a63a32f3f80688d17da9d1877341db78757e </tarball-checksum>
 </plugin>
