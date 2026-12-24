@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://ci.appveyor.com/project/rgleason/logbookkonni-pi/builds/55339313 -->
+<!-- https://ci.appveyor.com/project/rgleason/logbookkonni-pi/builds/55339385 -->
 <plugin version="1">
   <name> Logbook </name>
-  <version> 1.5.10.0+272.5dfaa00 </version>
+  <version> 1.5.10.0+273.8b84105 </version>
   <release> 0 </release>
   <summary> Complex, feature-rich logbook </summary>
 
@@ -20,6 +20,6 @@ search LogbookKonni
   <target>msvc-wx32</target>
   <target-version>10</target-version>
   <target-arch>x86</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-alpha/raw/names/Logbook-1.5-msvc-wx32-10-tarball/versions/1.5.10.0+272.5dfaa00/Logbook-1.5.10.0+272.5dfaa00_msvc-wx32-10-x86.tar.gz </tarball-url>
-  <tarball-checksum> bc6f953507556b9fe11416788dde7df278f8231a12a6f73aabf5329b1ef06f88 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-alpha/raw/names/Logbook-1.5-msvc-wx32-10-tarball/versions/1.5.10.0+273.8b84105/Logbook-1.5.10.0+273.8b84105_msvc-wx32-10-x86.tar.gz </tarball-url>
+  <tarball-checksum> 417f7eaec77c7e03a7be5321a1a45f30589e8e22d39cc2cb89f2f10a323f1bf4 </tarball-checksum>
 </plugin>
