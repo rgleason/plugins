@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- https://ci.appveyor.com/project/rgleason/vdr-pi/builds/55339443 -->
+<plugin version="1">
+  <name> VDR </name>
+  <version> 1.4.3.0+551.d6dac7c </version>
+  <release> 0 </release>
+  <summary> Voyage Data Recorder </summary>
+
+  <api-version> 1.19 </api-version>
+  <open-source> yes </open-source>
+  <author> Rick Gleason </author>
+  <source>  </source>
+  <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+
+  <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+
+  <target>msvc-wx32</target>
+  <target-version>10</target-version>
+  <target-arch>x86</target-arch>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-alpha/raw/names/VDR-1.4-msvc-wx32-10-tarball/versions/1.4.3.0+551.d6dac7c/VDR-1.4.3.0+551.d6dac7c_msvc-wx32-10-x86.tar.gz </tarball-url>
+  <tarball-checksum> 43c64568c9ea55d4107295ddf3d51659dfbedc568fe34d4cb969d63e3d91cbee </tarball-checksum>
+</plugin>
