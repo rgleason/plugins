@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- https://ci.appveyor.com/project/rgleason/logbookkonni-pi/builds/55338915 -->
+<plugin version="1">
+  <name> Logbook </name>
+  <version> v1.5.10.0 </version>
+  <release> 0 </release>
+  <summary> Complex, feature-rich logbook </summary>
+
+  <api-version> 1.18 </api-version>
+  <open-source> yes </open-source>
+  <author> Del Elson </author>
+  <source>  </source>
+  <info-url> https://opencpn.org/OpenCPN/plugins/logbookkonni.html </info-url>
+
+  <description>  Marine Logbook
+with flexible and customizable layout. Help on YouTube,
+search LogbookKonni
+ </description>
+
+  <target>msvc-64</target>
+  <target-version>10</target-version>
+  <target-arch>x86</target-arch>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-prod/raw/names/Logbook-v1.5.10.0-msvc-64-10-tarball/versions/v1.5.10.0/Logbook-v1.5.10.0_msvc-64-10-x86.tar.gz </tarball-url>
+  <tarball-checksum> e2f135ec7635f899ad0d0e4bbcd4cd61fe2f1c815ee794674e0442f9556db0bc </tarball-checksum>
+</plugin>
