@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/rgleason/vdr_pi/6912 -->
+<!-- https://circleci.com/gh/rgleason/vdr_pi/6924 -->
 <plugin version="1">
   <name> VDR </name>
-  <version> 1.4.3.0+6912.7f322fe </version>
+  <version> 1.4.3.0+6924.9f7b226 </version>
   <release> 0 </release>
   <summary> Voyage Data Recorder </summary>
 
@@ -19,6 +19,6 @@ Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test p
   <target>android-arm64</target>
   <target-version>16</target-version>
   <target-arch>arm64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-alpha/raw/names/VDR-1.4-android-arm64-A64-16-tarball/versions/1.4.3.0+6912.7f322fe/VDR-1.4.3.0+6912.7f322fe_android-arm64-16-arm64.tar.gz </tarball-url>
-  <tarball-checksum> 9010babb842748775bad022cb14819fe965c29198a17e460dbc2d17e81fbc841 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-alpha/raw/names/VDR-1.4-android-arm64-A64-16-tarball/versions/1.4.3.0+6924.9f7b226/VDR-1.4.3.0+6924.9f7b226_android-arm64-16-arm64.tar.gz </tarball-url>
+  <tarball-checksum> 69c1a12e3ebd939ce437c84ee7f50d2eea80339d0e9a93c1a74d28b9dbdfd0e9 </tarball-checksum>
 </plugin>
