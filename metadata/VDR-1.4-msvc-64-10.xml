@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://ci.appveyor.com/project/rgleason/vdr-pi/builds/55342573 -->
+<!-- https://ci.appveyor.com/project/rgleason/vdr-pi/builds/55342737 -->
 <plugin version="1">
   <name> VDR </name>
-  <version> 1.4.3.0+564.72d6fd1 </version>
+  <version> 1.4.3.0+565.9b0503e </version>
   <release> 0 </release>
   <summary> Voyage Data Recorder </summary>
 
@@ -19,6 +19,6 @@ Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test p
   <target>msvc-64</target>
   <target-version>10</target-version>
   <target-arch>x86</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-alpha/raw/names/VDR-1.4-msvc-64-10-tarball/versions/1.4.3.0+564.72d6fd1/VDR-1.4.3.0+564.72d6fd1_msvc-64-10-x86.tar.gz </tarball-url>
-  <tarball-checksum> 5a4ca7bb1a9dc245e12a05e355b5667b64da574ba94116a47f5f58bd3771fb40 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-alpha/raw/names/VDR-1.4-msvc-64-10-tarball/versions/1.4.3.0+565.9b0503e/VDR-1.4.3.0+565.9b0503e_msvc-64-10-x86.tar.gz </tarball-url>
+  <tarball-checksum> 4f255eeb647ad6e86e8e303bace25507006b30e2de59bebaa03692e97ebec7cb </tarball-checksum>
 </plugin>
