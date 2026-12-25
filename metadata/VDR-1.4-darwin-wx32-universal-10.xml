@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/rgleason/vdr_pi/6887 -->
+<!-- https://circleci.com/gh/rgleason/vdr_pi/6905 -->
 <plugin version="1">
   <name> VDR </name>
-  <version> 1.4.3.0+6887.cddf1a1 </version>
+  <version> 1.4.3.0+6905.7f322fe </version>
   <release> 0 </release>
   <summary> Voyage Data Recorder </summary>
 
@@ -19,6 +19,6 @@ Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test p
   <target>darwin-wx32</target>
   <target-version>10</target-version>
   <target-arch>arm64;x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-alpha/raw/names/VDR-1.4-darwin-wx32-universal-10-tarball/versions/1.4.3.0+6887.cddf1a1/VDR-1.4.3.0+6887.cddf1a1_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> 30e8166c1acde23623b609f4b59fe4529ff17c54ae6395d6086906b3ba946ce5 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-alpha/raw/names/VDR-1.4-darwin-wx32-universal-10-tarball/versions/1.4.3.0+6905.7f322fe/VDR-1.4.3.0+6905.7f322fe_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> fb6e47c8f89015ff86277cbc04d9e5fa397036c61d33629721ca503e87030917 </tarball-checksum>
 </plugin>
