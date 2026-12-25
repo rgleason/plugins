@@ -2,7 +2,7 @@
 <!--  -->
 <plugin version="1">
   <name> VDR </name>
-  <version> 1.4.3.0+6934.d3beb0a </version>
+  <version> 1.4.3.0+6949.f569e25 </version>
   <release> 0 </release>
   <summary> Voyage Data Recorder </summary>
 
@@ -19,6 +19,6 @@ Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test p
   <target>debian-x86_64</target>
   <target-version>14</target-version>
   <target-arch>x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-alpha/raw/names/VDR-1.4-debian-x86_64-14-tarball/versions/1.4.3.0+6934.d3beb0a/VDR-1.4.3.0+6934.d3beb0a_debian-x86_64-14-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> aa2559e1e0b5cdbb00ee4b62a2bda007fe1f55f76eb0f29c694ba1b1e9bacb3c </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-alpha/raw/names/VDR-1.4-debian-x86_64-14-tarball/versions/1.4.3.0+6949.f569e25/VDR-1.4.3.0+6949.f569e25_debian-x86_64-14-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> 0860e278f5c4eaf824b8d3361ef7b3c7ec8036a518eaedece087a77b7d8d8e93 </tarball-checksum>
 </plugin>
